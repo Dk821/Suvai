@@ -1,0 +1,1 @@
+export const navItems = [['home', '/'], ['about', '/about'], ['services', '/services'], ['menu', '/menu'], ['gallery', '/gallery'], ['team', '/team'], ['testimonials', '/testimonials'], ['contact', '/contact']]

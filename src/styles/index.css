@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-deep: #174d35;
+  --color-forest: #236b45;
+  --color-sage: #eaf2ea;
+  --color-cream: #faf9f3;
+  --color-gold: #c6a45c;
+  --color-bronze: #735a22; /* gold dark enough for text on light backgrounds */
+  --color-ink: #1d2a23;
+  --color-night: #0e2f21;
+  --font-display: 'Marcellus', 'Noto Serif Tamil Variable', serif;
+  --font-sans: 'Figtree Variable', 'Noto Sans Tamil Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 9rem; }
+  body { background: #fff; color: var(--color-ink); font-family: var(--font-sans); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.2; text-wrap: balance; }
+  html[lang='ta'] h1, html[lang='ta'] h2, html[lang='ta'] h3 { font-weight: 600; line-height: 1.45; }
+  html[lang='ta'] body { line-height: 1.85; }
+  :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+  button, summary { cursor: pointer; }
+}
+
+@layer components {
+  .shell { width: 100%; max-width: 78rem; margin-inline: auto; padding-inline: 1.25rem; }
+  .band { padding-block: clamp(4rem, 9vw, 7.5rem); }
+  .h-display { font-size: clamp(2.4rem, 6.4vw, 5rem); }
+  .h-section { font-size: clamp(1.9rem, 3.8vw, 3rem); }
+  html[lang='ta'] .h-display { font-size: clamp(1.75rem, 4.4vw, 3.4rem); }
+  html[lang='ta'] .h-section { font-size: clamp(1.45rem, 2.8vw, 2.25rem); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 3rem; padding: .7rem 1.6rem; border: 1px solid transparent; border-radius: 2px; font-weight: 600; font-size: .95rem; line-height: 1.4; text-align: center; transition: background-color .25s, color .25s, border-color .25s; }
+  .btn-primary { background: var(--color-deep); color: #fff; }
+  .btn-primary:hover { background: var(--color-forest); }
+  .btn-light { background: #fff; color: var(--color-deep); }
+  .btn-light:hover { background: var(--color-sage); }
+  .btn-outline { border-color: color-mix(in srgb, var(--color-deep) 40%, transparent); color: var(--color-deep); }
+  .btn-outline:hover { background: var(--color-sage); }
+  .btn-ghost { border-color: rgb(255 255 255 / .55); color: #fff; }
+  .btn-ghost:hover { background: rgb(255 255 255 / .12); }
+
+  .link { display: inline-flex; align-items: center; gap: .4rem; font-weight: 600; color: var(--color-forest); text-decoration: underline; text-decoration-color: var(--color-gold); text-underline-offset: 6px; }
+  .link:hover { color: var(--color-deep); text-decoration-color: currentColor; }
+
+  .chip { white-space: nowrap; padding: .55rem 1.05rem; border: 1px solid #174d3533; border-radius: 2px; font-size: .9rem; color: var(--color-deep); background: #fff; transition: background-color .2s, color .2s; }
+  .chip[aria-pressed='true'] { background: var(--color-deep); border-color: var(--color-deep); color: #fff; }
+
+  .field { width: 100%; min-height: 3rem; padding: .65rem .85rem; background: #fff; color: var(--color-ink); border: 1px solid #174d3540; border-radius: 2px; font: inherit; }
+  .field[aria-invalid='true'] { border-color: #a3261b; background: #fff7f6; }
+
+  .zoom { overflow: hidden; background: var(--color-sage); }
+  .zoom img { transition: transform .8s cubic-bezier(.2, .6, .2, 1); }
+  .group:hover .zoom img, .zoom.group:hover img { transform: scale(1.05); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+}
