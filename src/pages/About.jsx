@@ -2,7 +2,6 @@ import PageHeader from '../components/PageHeader'
 import AboutSection from '../components/AboutSection'
 import Stats from '../components/Stats'
 import WhyUs from '../components/WhyUs'
-import BananaLeaf from '../components/BananaLeaf'
 import { useLanguage } from '../hooks/useLanguage'
 import { useSeo } from '../hooks/useSeo'
 
@@ -15,7 +14,6 @@ export default function About() {
       <AboutSection full />
       <Stats />
       <WhyUs />
-      <BananaLeaf />
     </>
   )
 }

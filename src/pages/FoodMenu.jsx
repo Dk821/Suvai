@@ -4,7 +4,6 @@ import SectionTitle from '../components/SectionTitle'
 import FilterBar from '../components/FilterBar'
 import FoodCard from '../components/FoodCard'
 import PackageBuilder from '../components/PackageBuilder'
-import BananaLeaf from '../components/BananaLeaf'
 import Img from '../components/Img'
 import WhatsAppButton from '../components/WhatsAppButton'
 import { useContent } from '../hooks/useContent'
@@ -56,7 +55,6 @@ export default function FoodMenu() {
         </div>
       </section>
       <PackageBuilder />
-      <BananaLeaf />
     </>
   )
 }

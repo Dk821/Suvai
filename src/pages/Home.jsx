@@ -5,7 +5,6 @@ import Stats from '../components/Stats'
 import ServiceCard from '../components/ServiceCard'
 import SectionTitle from '../components/SectionTitle'
 import WhyUs from '../components/WhyUs'
-import BananaLeaf from '../components/BananaLeaf'
 import FoodCard from '../components/FoodCard'
 import Gallery from '../components/Gallery'
 import TeamGrid from '../components/TeamGrid'
@@ -40,7 +39,6 @@ export default function Home() {
         </div>
       </section>
       <WhyUs />
-      <BananaLeaf />
       <section className="band">
         <div className="shell">
           <SectionTitle title={t.menu.title} lead={t.menu.lead} />
